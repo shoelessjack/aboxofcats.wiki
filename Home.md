@@ -1,0 +1,2 @@
+Welcome to the aboxofcats wiki!
+Most people probably won't find this too exciting, since it's just my personal Web site files. It uses Bootstrap, CodeIgniter, and JQuery, plus some custom coding.  Okay, I find it exciting, but I don't blame you for just moving along to another git.
